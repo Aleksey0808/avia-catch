@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "38760423851",
+    "project_id": "aviacatchdraft",
+    "storage_bucket": "aviacatchdraft.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38760423851:android:d43578b718e3c9e03072ee",
+        "android_client_info": {
+          "package_name": "com.aaviiaruushh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzTVmTJivCKr0DeyxPxHocSqstF0xWwjw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38760423851:android:affab974603104f73072ee",
+        "android_client_info": {
+          "package_name": "com.avviiahuuntt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzTVmTJivCKr0DeyxPxHocSqstF0xWwjw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
